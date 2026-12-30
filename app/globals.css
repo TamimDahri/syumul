@@ -1113,3 +1113,79 @@ nav a:focus-visible {
     display: none;
   }
 }
+
+/* Legal pages */
+
+.legal {
+  max-width: 760px;
+  padding-top: 48px;
+  padding-bottom: 80px;
+}
+
+.legal-lang {
+  display: flex;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink-2);
+  margin-bottom: 32px;
+}
+
+.legal-lang a {
+  color: var(--green-600);
+}
+
+.legal h1 {
+  font-size: clamp(32px, 4vw, 44px);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.legal-meta {
+  margin-top: 10px;
+  font-size: 14px;
+  color: var(--ink-2);
+}
+
+.legal-intro {
+  margin-top: 24px;
+  font-size: 17px;
+  color: var(--ink);
+}
+
+.legal section {
+  margin-top: 32px;
+}
+
+.legal h2 {
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-bottom: 10px;
+}
+
+.legal p,
+.legal li {
+  color: var(--ink-2);
+  font-size: 16px;
+}
+
+.legal p + p,
+.legal ul + p,
+.legal p + ul {
+  margin-top: 10px;
+}
+
+.legal ul {
+  margin: 0;
+  padding-left: 22px;
+  list-style: disc;
+  display: grid;
+  gap: 8px;
+}
+
+.legal hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 64px 0;
+}

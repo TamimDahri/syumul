@@ -653,6 +653,10 @@ export default function Home() {
             <a href="#akan-datang">Coming soon</a>
             <a href="#white-label">Untuk organisasi</a>
             <a href={contactHref}>{CONTACT_EMAIL}</a>
+            <a href="/privacy">Privacy</a>
+            <a href="/terms">Terms</a>
+            <a href="/support">Support</a>
+            <a href="/delete-account">Delete account</a>
           </nav>
           <small>© {new Date().getFullYear()} Syumul</small>
         </div>

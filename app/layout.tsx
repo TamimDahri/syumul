@@ -15,13 +15,13 @@ const jakarta = localFont({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://syumul.com"),
-  title: "Syumul — App induk untuk kehidupan Muslim",
+  title: "Syumul — Muslim super app",
   description:
-    "Syumul menghimpunkan waktu solat, kiblat, al-Quran dan semakan halal dalam satu app, serta menggerakkan app berjenama untuk masjid, institusi dan perniagaan.",
+    "Waktu solat, Qiblat, al-Quran, semakan halal, masjid berdekatan, zakat dan Tanya Ustaz dalam satu app.",
   openGraph: {
     title: "Syumul — Satu app. Seluruh kehidupan Muslim.",
     description:
-      "Muslim super app dan platform app berjenama (white-label) untuk organisasi.",
+      "Muslim super app: solat, Quran, halal, masjid, zakat dan Tanya Ustaz.",
     url: "https://syumul.com",
     siteName: "Syumul",
     locale: "ms_MY",
